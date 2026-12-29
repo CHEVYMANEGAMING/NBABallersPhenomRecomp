@@ -4,6 +4,10 @@ A fan-made Windows port of **NBA Ballers: Phenom** (original Xbox, 2006), with H
 
 It isn't an emulator. The app takes **your own copy of the game** and rebuilds it on your PC as a normal Windows program.
 
+**[Download the latest version](https://github.com/Chevymanegaming/NBABallersPhenomRecomp/releases)**
+
+![Anthony Edwards against Michael Jordan '85 in front of the 3D crowd](pictures/crowd_1on1.jpg)
+*Anthony Edwards against Michael Jordan '85, with the new 3D crowd behind them.*
 
 > **You need your own copy of the game.** The game itself is not included here, so please don't ask for it or share links to it.
 
@@ -21,11 +25,25 @@ It isn't an emulator. The app takes **your own copy of the game** and rebuilds i
 
 Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. Anthony Edwards takes Latrell Sprewell's place. You can switch each new player off in the launcher, and the original roster comes back.
 
+| Anthony Edwards | Michael Jordan '96 |
+| --- | --- |
+| ![Anthony Edwards](pictures/face_edwards.jpg) | ![Michael Jordan '96](pictures/face_jordan96.jpg) |
+| **Michael Jordan '85** | **Charles Barkley '93** |
+| ![Michael Jordan '85](pictures/face_jordan85.jpg) | ![Charles Barkley '93](pictures/face_barkley.jpg) |
+
 **New faces**
 
 - LeBron James has a new 3D head, made to look like his 2005-06 season.
 - Kobe Bryant, Shaquille O'Neal, Carmelo Anthony, Lamar Odom and Allen Iverson have faces repainted 8 times as sharp as the disc's.
 - Skin color matches from head to toe on every player.
+
+| LeBron James | Kobe Bryant |
+| --- | --- |
+| ![LeBron James](pictures/face_james.jpg) | ![Kobe Bryant](pictures/face_bryant.jpg) |
+| **Allen Iverson** | **Carmelo Anthony** |
+| ![Allen Iverson](pictures/face_iverson.jpg) | ![Carmelo Anthony](pictures/face_anthony.jpg) |
+| **Shaquille O'Neal** | **Lamar Odom** |
+| ![Shaquille O'Neal](pictures/face_oneal.jpg) | ![Lamar Odom](pictures/face_odom.jpg) |
 
 **3D crowd**
 
@@ -34,7 +52,8 @@ Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. A
 - The people who pass you the ball got real hands and better bodies too.
 - Fans who sit or stand far away are still flat.
 
-
+![Fans before and after](pictures/preview_fans.jpg)
+*Preview of the models, not a game screenshot.*
 
 **Picture and speed**
 
@@ -51,7 +70,21 @@ Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. A
 - Share your players: export a player or your whole Workshop as a .zip, install someone else's, and undo the last import
 - Press **F10** in the game for settings and the roster editor
 
-*Preview picture, not a game screenshot.*
+**Roster editor in the game (F10)**
+
+Change a player's number, body size, category, headband, wristbands, rubber bands and more, and see it on him right away.
+
+| Charles Barkley '93 | Michael Jordan '96 |
+| --- | --- |
+| ![Editing Charles Barkley](pictures/editor_barkley.jpg) | ![Editing Michael Jordan '96](pictures/editor_jordan96.jpg) |
+
+## More screenshots
+
+| | |
+| --- | --- |
+| ![Anthony Edwards on the court](pictures/edwards_court.jpg) | ![Anthony Edwards going up for a dunk](pictures/game_dunk.jpg) |
+| ![2-on-2 at night](pictures/game_2on2.jpg) | ![Carmelo Anthony on the attack](pictures/game_2on2_b.jpg) |
+| ![Kobe Bryant and Carmelo Anthony](pictures/bryant_court.jpg) | ![Michael Jordan '85 in the roster editor](pictures/editor_jordan85.jpg) |
 
 ## What you need
 
@@ -84,7 +117,7 @@ The port is kept in `%LOCALAPPDATA%\BallersPhenom`, so make sure the drive Windo
 - This is a beta, so expect some bugs.
 - Kyrie Irving still has a placeholder face.
 - In widescreen, the scores and names stay in the middle of the screen.
-- Widescreen menus are new, so a menu here and there may look off.
+- In widescreen, the title screen shows uneven edges, and other menus may look off here and there.
 - It has only been tested on one PC so far, a laptop with an RTX 3050. If it runs slowly, lower **Graphics quality** or turn off **3D crowd**.
 
 ## Something went wrong?
