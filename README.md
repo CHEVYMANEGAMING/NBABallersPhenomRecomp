@@ -64,7 +64,7 @@ Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. A
 
 **Launcher**
 
-- One file, **BallersLauncher.exe**, with settings, controls and mods in one place, and no command prompts
+- One file, **NBABallersPhenomRecomp-v2.1.2-beta-windows-x64.exe**, with settings, controls and mods in one place, and no command prompts
 - Xbox controllers and keyboard, with keys you can change
 - Workshop: put your own pictures on jerseys, faces and courts, and pick headbands, sleeves and pads for each player
 - Share your players: export a player or your whole Workshop as a .zip, install someone else's, and undo the last import
@@ -98,7 +98,7 @@ You don't need to install Python or anything else. It's all inside the launcher.
 
 ## How to install
 
-1. Download **BallersLauncher.exe** from the **Releases** page.
+1. Download **NBABallersPhenomRecomp-v2.1.2-beta-windows-x64.exe** from the **Releases** page.
 2. Open it. Windows may warn you that it doesn't know the app, since it isn't signed. The first start takes a moment while it unpacks.
 3. Choose your disc image and let the launcher build the port. This takes a while, but it only happens once.
 4. Press **Play**. The first start takes a few extra minutes while your PC makes the HD pictures.
