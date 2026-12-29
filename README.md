@@ -4,8 +4,6 @@ A fan-made Windows port of **NBA Ballers: Phenom** (original Xbox, 2006), with H
 
 It isn't an emulator. The app takes **your own copy of the game** and rebuilds it on your PC as a normal Windows program.
 
-![2-on-2 in the port](pictures/game_dunk.jpg)
-*Real gameplay: Anthony Edwards dunking over LeBron James and Carmelo Anthony.*
 
 > **You need your own copy of the game.** The game itself is not included here, so please don't ask for it or share links to it.
 
@@ -36,8 +34,7 @@ Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. A
 - The people who pass you the ball got real hands and better bodies too.
 - Fans who sit or stand far away are still flat.
 
-![Fans before and after](pictures/preview_fans.jpg)
-*Preview picture, not a game screenshot.*
+
 
 **Picture and speed**
 
@@ -54,7 +51,6 @@ Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. A
 - Share your players: export a player or your whole Workshop as a .zip, install someone else's, and undo the last import
 - Press **F10** in the game for settings and the roster editor
 
-![Anthony Edwards, home and away](pictures/preview_edwards.jpg)
 *Preview picture, not a game screenshot.*
 
 ## What you need
