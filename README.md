@@ -22,14 +22,18 @@ It isn't an emulator. The app takes **your own copy of the game** and rebuilds i
 | Michael Jordan '85 | Bulls #23 | With hair, classic jersey and short shorts |
 | Charles Barkley '93 | Suns #34 | Purple and white uniforms, own 3D head |
 | Kyrie Irving | Mavericks #11 | Playable, but his face is still a placeholder |
+| Tray | Black jacket and camo shorts | The streamer, under **Personalities**. Own 3D head and outfit, moving mouth and eyes, announcer says his name |
 
-Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. Anthony Edwards takes Latrell Sprewell's place. You can switch each new player off in the launcher, and the original roster comes back.
+Kyrie, both Jordans, Barkley and Tray use player slots that were hidden on the disc. Anthony Edwards takes Latrell Sprewell's place. You can switch each new player off in the launcher, and the original roster comes back.
 
 | Anthony Edwards | Michael Jordan '96 |
 | --- | --- |
 | ![Anthony Edwards](pictures/face_edwards.jpg) | ![Michael Jordan '96](pictures/face_jordan96.jpg) |
 | **Michael Jordan '85** | **Charles Barkley '93** |
 | ![Michael Jordan '85](pictures/face_jordan85.jpg) | ![Charles Barkley '93](pictures/face_barkley.jpg) |
+
+![Tray](pictures/face_tray.jpg)
+*Tray. Preview of the model, not a game screenshot.*
 
 **New faces**
 
@@ -64,7 +68,7 @@ Kyrie, both Jordans and Barkley use player slots that were hidden on the disc. A
 
 **Launcher**
 
-- One file, **NBABallersPhenomRecomp-v2.1.2-beta-windows-x64.exe**, with settings, controls and mods in one place, and no command prompts
+- One .exe with settings, controls and mods in one place, and no command prompts
 - Xbox controllers and keyboard, with keys you can change
 - Workshop: put your own pictures on jerseys, faces and courts, and pick headbands, sleeves and pads for each player
 - Share your players: export a player or your whole Workshop as a .zip, install someone else's, and undo the last import
@@ -98,8 +102,8 @@ You don't need to install Python or anything else. It's all inside the launcher.
 
 ## How to install
 
-1. Download **NBABallersPhenomRecomp-v2.1.2-beta-windows-x64.exe** from the **Releases** page.
-2. Open it. Windows may warn you that it doesn't know the app, since it isn't signed. The first start takes a moment while it unpacks.
+1. Go to the **Releases** page and, under **Assets**, download the file that ends in **windows-x64.exe**, such as `NBABallersPhenomRecomp-v2.1.3-beta-windows-x64.exe`. You don't need the "Source code" files.
+2. Open it. There's nothing to extract. Windows may warn you that it doesn't know the app, since it isn't signed. The first start takes a moment while it unpacks.
 3. Choose your disc image and let the launcher build the port. This takes a while, but it only happens once.
 4. Press **Play**. The first start takes a few extra minutes while your PC makes the HD pictures.
 
@@ -108,8 +112,8 @@ The port is kept in `%LOCALAPPDATA%\BallersPhenom`, so make sure the drive Windo
 ## How to update
 
 1. Close the game and the launcher.
-2. Download the new **BallersLauncher.exe** from the **Releases** page and use it in place of the old one.
-3. Open it. It updates itself and keeps your game, saves, settings and edited players.
+2. Download the newest file that ends in **windows-x64.exe** from the **Releases** page.
+3. Open it. It updates itself and keeps your game, saves, settings and edited players. After that you can delete the old .exe.
 4. If it shows **Update the port**, press it.
 
 ## Known problems
