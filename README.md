@@ -32,8 +32,8 @@ Kyrie, both Jordans, Barkley and Tray use player slots that were hidden on the d
 | **Michael Jordan '85** | **Charles Barkley '93** |
 | ![Michael Jordan '85](pictures/face_jordan85.jpg) | ![Charles Barkley '93](pictures/face_barkley.jpg) |
 
-![Tray](pictures/face_tray.jpg)
-*Tray. Preview of the model, not a game screenshot.*
+![Tray on the player select screen](pictures/face_tray.png)
+*Tray on the player select screen, under Personalities.*
 
 **New faces**
 
